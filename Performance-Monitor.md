@@ -1,4 +1,10 @@
+## Performance Monitor
+The performance monitor keeps track of all the engine's real-time performance statistics so that the user can debug any issue that may be occurring.  
 
+<img src="https://github.com/TristanFish/SuperBongoEngine/blob/master/Media/PerformanceMonitor.JPG" width="280" height="137">
 
-
-<img src="https://github.com/TristanFish/SuperBongoEngine/blob/master/Media/PerformancePanel.JPG" width="475" height="350">
+## Usability Breakdown
+| Name          | Location      | Function  |
+| ------------- |:-------------:|:-------------:|
+| Limit FPS Checkbox  | Above the render loop time | Allow's the user's to toggle if they want to limit Frame's Per Second(FPS) |
+| Limit FPS TextBox | Above the render loop time | Allow's users to limit the max Frame Per Second(FPS) the engine will run at |
