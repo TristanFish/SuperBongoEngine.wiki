@@ -4,7 +4,7 @@ Our debug console contains the most important information to help you fix any pr
 <img src="https://github.com/TristanFish/SuperBongoEngine/blob/master/Media/ConsolePreSearch.JPG" width="1146" height="181">
 
 
-# Useability Breakdown
+## Useability Breakdown
 | Name          | Location      | Function  |
 | ------------- |:-------------:|:-------------:|
 | Clear Button  | Top left of the console window | Clears the console to a blank state|
