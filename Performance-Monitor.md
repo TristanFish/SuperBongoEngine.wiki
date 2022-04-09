@@ -7,4 +7,4 @@ The performance monitor keeps track of all the engine's real-time performance st
 | Name          | Location      | Function  |
 | ------------- |:-------------:|:-------------:|
 | Limit FPS Checkbox  | Above the render loop time | Allow's the user's to toggle if they want to limit Frame's Per Second(FPS) |
-| Limit FPS TextBox | Above the render loop time | Allow's users to limit the max Frame Per Second(FPS) the engine will run at |
+| Limit FPS TextBox | Beside the limit FPS checkbox | Allow's users to limit the max Frame Per Second(FPS) the engine will run at |
